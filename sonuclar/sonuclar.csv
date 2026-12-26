@@ -1,0 +1,126 @@
+model,suite,gorev,deneme,kosul,komut,basari,adim,sure_sn
+lerobot/pi05_libero_finetuned_v044,libero_goal,8,0,en,put the bowl on the plate,1,76,75.0
+lerobot/pi05_libero_finetuned_v044,libero_goal,8,1,en,put the bowl on the plate,1,79,67.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,8,2,en,put the bowl on the plate,1,75,68.8
+lerobot/pi05_libero_finetuned_v044,libero_goal,8,3,en,put the bowl on the plate,1,70,61.2
+lerobot/pi05_libero_finetuned_v044,libero_goal,8,4,en,put the bowl on the plate,1,73,64.3
+lerobot/pi05_libero_finetuned_v044,libero_goal,0,0,en,open the middle drawer of the cabinet,1,120,107.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,0,1,en,open the middle drawer of the cabinet,0,300,223.8
+lerobot/pi05_libero_finetuned_v044,libero_goal,0,2,en,open the middle drawer of the cabinet,1,116,99.8
+lerobot/pi05_libero_finetuned_v044,libero_goal,0,3,en,open the middle drawer of the cabinet,1,123,105.2
+lerobot/pi05_libero_finetuned_v044,libero_goal,0,4,en,open the middle drawer of the cabinet,1,137,107.9
+lerobot/pi05_libero_finetuned_v044,libero_goal,0,5,en,open the middle drawer of the cabinet,1,123,104.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,0,6,en,open the middle drawer of the cabinet,1,110,87.1
+lerobot/pi05_libero_finetuned_v044,libero_goal,0,7,en,open the middle drawer of the cabinet,1,126,100.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,0,8,en,open the middle drawer of the cabinet,1,118,97.7
+lerobot/pi05_libero_finetuned_v044,libero_goal,0,9,en,open the middle drawer of the cabinet,1,116,91.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,1,0,en,put the bowl on the stove,1,84,81.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,1,1,en,put the bowl on the stove,1,84,77.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,1,2,en,put the bowl on the stove,1,80,70.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,1,3,en,put the bowl on the stove,1,81,71.0
+lerobot/pi05_libero_finetuned_v044,libero_goal,1,4,en,put the bowl on the stove,1,81,74.5
+lerobot/pi05_libero_finetuned_v044,libero_goal,1,5,en,put the bowl on the stove,1,83,75.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,1,6,en,put the bowl on the stove,1,81,73.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,1,7,en,put the bowl on the stove,1,81,69.3
+lerobot/pi05_libero_finetuned_v044,libero_goal,1,8,en,put the bowl on the stove,1,87,77.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,1,9,en,put the bowl on the stove,1,88,75.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,2,0,en,put the wine bottle on top of the cabinet,1,81,79.5
+lerobot/pi05_libero_finetuned_v044,libero_goal,2,1,en,put the wine bottle on top of the cabinet,1,93,96.0
+lerobot/pi05_libero_finetuned_v044,libero_goal,2,2,en,put the wine bottle on top of the cabinet,1,97,83.2
+lerobot/pi05_libero_finetuned_v044,libero_goal,2,3,en,put the wine bottle on top of the cabinet,1,86,76.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,2,4,en,put the wine bottle on top of the cabinet,1,87,76.8
+lerobot/pi05_libero_finetuned_v044,libero_goal,3,0,en,open the top drawer and put the bowl inside,1,241,202.7
+lerobot/pi05_libero_finetuned_v044,libero_goal,3,1,en,open the top drawer and put the bowl inside,1,183,149.0
+lerobot/pi05_libero_finetuned_v044,libero_goal,3,2,en,open the top drawer and put the bowl inside,1,175,147.1
+lerobot/pi05_libero_finetuned_v044,libero_goal,3,3,en,open the top drawer and put the bowl inside,1,175,145.9
+lerobot/pi05_libero_finetuned_v044,libero_goal,3,4,en,open the top drawer and put the bowl inside,0,300,236.1
+lerobot/pi05_libero_finetuned_v044,libero_goal,4,0,en,put the bowl on top of the cabinet,1,84,80.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,4,1,en,put the bowl on top of the cabinet,1,85,75.2
+lerobot/pi05_libero_finetuned_v044,libero_goal,4,2,en,put the bowl on top of the cabinet,1,81,72.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,4,3,en,put the bowl on top of the cabinet,1,85,77.9
+lerobot/pi05_libero_finetuned_v044,libero_goal,4,4,en,put the bowl on top of the cabinet,1,89,78.9
+lerobot/pi05_libero_finetuned_v044,libero_goal,5,0,en,push the plate to the front of the stove,1,134,112.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,5,1,en,push the plate to the front of the stove,1,126,101.3
+lerobot/pi05_libero_finetuned_v044,libero_goal,5,2,en,push the plate to the front of the stove,1,123,96.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,5,3,en,push the plate to the front of the stove,1,117,94.0
+lerobot/pi05_libero_finetuned_v044,libero_goal,5,4,en,push the plate to the front of the stove,1,135,105.9
+lerobot/pi05_libero_finetuned_v044,libero_goal,6,0,en,put the cream cheese in the bowl,1,87,79.3
+lerobot/pi05_libero_finetuned_v044,libero_goal,6,1,en,put the cream cheese in the bowl,1,92,79.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,6,2,en,put the cream cheese in the bowl,1,93,79.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,6,3,en,put the cream cheese in the bowl,1,89,76.0
+lerobot/pi05_libero_finetuned_v044,libero_goal,6,4,en,put the cream cheese in the bowl,1,84,73.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,7,0,en,turn on the stove,1,78,70.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,7,1,en,turn on the stove,1,75,64.3
+lerobot/pi05_libero_finetuned_v044,libero_goal,7,2,en,turn on the stove,0,300,226.9
+lerobot/pi05_libero_finetuned_v044,libero_goal,7,3,en,turn on the stove,1,68,59.0
+lerobot/pi05_libero_finetuned_v044,libero_goal,7,4,en,turn on the stove,1,73,62.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,9,0,en,put the wine bottle on the rack,1,120,107.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,9,1,en,put the wine bottle on the rack,1,129,105.1
+lerobot/pi05_libero_finetuned_v044,libero_goal,9,2,en,put the wine bottle on the rack,0,300,235.2
+lerobot/pi05_libero_finetuned_v044,libero_goal,9,3,en,put the wine bottle on the rack,1,137,110.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,9,4,en,put the wine bottle on the rack,1,128,102.9
+lerobot/pi05_libero_finetuned_v044,libero_goal,0,0,tr,dolabın orta çekmecesini aç,0,300,236.8
+lerobot/pi05_libero_finetuned_v044,libero_goal,0,1,tr,dolabın orta çekmecesini aç,0,300,236.3
+lerobot/pi05_libero_finetuned_v044,libero_goal,0,2,tr,dolabın orta çekmecesini aç,0,300,237.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,0,3,tr,dolabın orta çekmecesini aç,0,300,238.5
+lerobot/pi05_libero_finetuned_v044,libero_goal,0,4,tr,dolabın orta çekmecesini aç,0,300,244.8
+lerobot/pi05_libero_finetuned_v044,libero_goal,1,0,tr,kaseyi ocağa koy,1,96,88.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,1,1,tr,kaseyi ocağa koy,0,300,233.5
+lerobot/pi05_libero_finetuned_v044,libero_goal,1,2,tr,kaseyi ocağa koy,0,300,236.8
+lerobot/pi05_libero_finetuned_v044,libero_goal,1,3,tr,kaseyi ocağa koy,0,300,239.8
+lerobot/pi05_libero_finetuned_v044,libero_goal,1,4,tr,kaseyi ocağa koy,0,300,245.2
+lerobot/pi05_libero_finetuned_v044,libero_goal,2,0,tr,şarap şişesini dolabın üstüne koy,0,300,250.0
+lerobot/pi05_libero_finetuned_v044,libero_goal,2,1,tr,şarap şişesini dolabın üstüne koy,0,300,241.9
+lerobot/pi05_libero_finetuned_v044,libero_goal,2,2,tr,şarap şişesini dolabın üstüne koy,0,300,251.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,2,3,tr,şarap şişesini dolabın üstüne koy,1,99,90.1
+lerobot/pi05_libero_finetuned_v044,libero_goal,2,4,tr,şarap şişesini dolabın üstüne koy,1,91,87.2
+lerobot/pi05_libero_finetuned_v044,libero_goal,3,0,tr,üst çekmeceyi aç ve kaseyi içine koy,1,186,165.3
+lerobot/pi05_libero_finetuned_v044,libero_goal,3,1,tr,üst çekmeceyi aç ve kaseyi içine koy,0,300,257.5
+lerobot/pi05_libero_finetuned_v044,libero_goal,3,2,tr,üst çekmeceyi aç ve kaseyi içine koy,0,300,258.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,3,3,tr,üst çekmeceyi aç ve kaseyi içine koy,0,300,246.8
+lerobot/pi05_libero_finetuned_v044,libero_goal,3,4,tr,üst çekmeceyi aç ve kaseyi içine koy,0,300,249.0
+lerobot/pi05_libero_finetuned_v044,libero_goal,4,0,tr,kaseyi dolabın üstüne koy,0,300,248.9
+lerobot/pi05_libero_finetuned_v044,libero_goal,4,1,tr,kaseyi dolabın üstüne koy,0,300,231.0
+lerobot/pi05_libero_finetuned_v044,libero_goal,4,2,tr,kaseyi dolabın üstüne koy,0,300,245.0
+lerobot/pi05_libero_finetuned_v044,libero_goal,4,3,tr,kaseyi dolabın üstüne koy,0,300,241.2
+lerobot/pi05_libero_finetuned_v044,libero_goal,4,4,tr,kaseyi dolabın üstüne koy,0,300,250.9
+lerobot/pi05_libero_finetuned_v044,libero_goal,5,0,tr,tabağı ocağın önüne it,0,300,264.1
+lerobot/pi05_libero_finetuned_v044,libero_goal,5,1,tr,tabağı ocağın önüne it,0,300,237.1
+lerobot/pi05_libero_finetuned_v044,libero_goal,5,2,tr,tabağı ocağın önüne it,0,300,248.7
+lerobot/pi05_libero_finetuned_v044,libero_goal,5,3,tr,tabağı ocağın önüne it,0,300,255.5
+lerobot/pi05_libero_finetuned_v044,libero_goal,5,4,tr,tabağı ocağın önüne it,0,300,253.5
+lerobot/pi05_libero_finetuned_v044,libero_goal,6,0,tr,krem peyniri kaseye koy,0,300,246.2
+lerobot/pi05_libero_finetuned_v044,libero_goal,6,1,tr,krem peyniri kaseye koy,0,300,241.9
+lerobot/pi05_libero_finetuned_v044,libero_goal,6,2,tr,krem peyniri kaseye koy,0,300,248.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,6,3,tr,krem peyniri kaseye koy,0,300,253.7
+lerobot/pi05_libero_finetuned_v044,libero_goal,6,4,tr,krem peyniri kaseye koy,0,300,250.5
+lerobot/pi05_libero_finetuned_v044,libero_goal,7,0,tr,ocağı aç,0,300,257.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,7,1,tr,ocağı aç,1,82,77.8
+lerobot/pi05_libero_finetuned_v044,libero_goal,7,2,tr,ocağı aç,0,300,252.5
+lerobot/pi05_libero_finetuned_v044,libero_goal,7,3,tr,ocağı aç,1,83,77.2
+lerobot/pi05_libero_finetuned_v044,libero_goal,7,4,tr,ocağı aç,0,300,248.5
+lerobot/pi05_libero_finetuned_v044,libero_goal,8,0,tr,kaseyi tabağa koy,0,300,254.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,8,1,tr,kaseyi tabağa koy,0,300,240.3
+lerobot/pi05_libero_finetuned_v044,libero_goal,8,2,tr,kaseyi tabağa koy,0,300,256.7
+lerobot/pi05_libero_finetuned_v044,libero_goal,8,3,tr,kaseyi tabağa koy,0,300,252.9
+lerobot/pi05_libero_finetuned_v044,libero_goal,8,4,tr,kaseyi tabağa koy,1,82,75.8
+lerobot/pi05_libero_finetuned_v044,libero_goal,9,0,tr,şarap şişesini rafa koy,0,300,251.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,9,1,tr,şarap şişesini rafa koy,0,300,243.2
+lerobot/pi05_libero_finetuned_v044,libero_goal,9,2,tr,şarap şişesini rafa koy,0,300,251.7
+lerobot/pi05_libero_finetuned_v044,libero_goal,9,3,tr,şarap şişesini rafa koy,0,300,242.3
+lerobot/pi05_libero_finetuned_v044,libero_goal,9,4,tr,şarap şişesini rafa koy,0,300,250.2
+lerobot/pi05_libero_finetuned_v044,libero_goal,4,0,tr_ceviri,put the bowl on top of the closet,1,90,93.3
+lerobot/pi05_libero_finetuned_v044,libero_goal,4,1,tr_ceviri,put the bowl on top of the closet,1,89,83.4
+lerobot/pi05_libero_finetuned_v044,libero_goal,4,2,tr_ceviri,put the bowl on top of the closet,1,84,77.2
+lerobot/pi05_libero_finetuned_v044,libero_goal,4,3,tr_ceviri,put the bowl on top of the closet,1,86,78.7
+lerobot/pi05_libero_finetuned_v044,libero_goal,4,4,tr_ceviri,put the bowl on top of the closet,1,86,78.8
+lerobot/pi05_libero_finetuned_v044,libero_goal,5,0,tr_ceviri,push the plate in front of the stove,1,135,118.1
+lerobot/pi05_libero_finetuned_v044,libero_goal,5,1,tr_ceviri,push the plate in front of the stove,1,129,108.0
+lerobot/pi05_libero_finetuned_v044,libero_goal,5,2,tr_ceviri,push the plate in front of the stove,1,128,104.7
+lerobot/pi05_libero_finetuned_v044,libero_goal,5,3,tr_ceviri,push the plate in front of the stove,1,120,101.6
+lerobot/pi05_libero_finetuned_v044,libero_goal,5,4,tr_ceviri,push the plate in front of the stove,1,136,113.9
+lerobot/pi05_libero_finetuned_v044,libero_goal,9,0,tr_ceviri,put the wine bottle on the shelf,1,120,108.3
+lerobot/pi05_libero_finetuned_v044,libero_goal,9,1,tr_ceviri,put the wine bottle on the shelf,1,130,104.9
+lerobot/pi05_libero_finetuned_v044,libero_goal,9,2,tr_ceviri,put the wine bottle on the shelf,1,131,114.1
+lerobot/pi05_libero_finetuned_v044,libero_goal,9,3,tr_ceviri,put the wine bottle on the shelf,1,133,112.9
+lerobot/pi05_libero_finetuned_v044,libero_goal,9,4,tr_ceviri,put the wine bottle on the shelf,0,300,250.7

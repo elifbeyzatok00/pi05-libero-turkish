@@ -13,16 +13,33 @@ Yeni bir model eğitilmez, hazır model yalnızca sınanır.
 
 ![alt text](image.png)
 
-## Durum ve ilk sonuçlar
+## Sonuçlar
 
-**Deneyler sürüyor.** Aşağıdaki Türkçe sonuç kesin değildir: 50 denemenin 19'u tamamlandı.
+Deneyler tamamlandı: 125 deneme (60 İngilizce, 50 Türkçe, 15 çeviri).
 
-| Koşul           | Kapsam                     | Başarı               |
-| --------------- | -------------------------- | -------------------- |
-| İngilizce       | 10 görev                   | 56/60 (%93)          |
-| İngilizce       | yalnızca görev 0–3         | 28/30 (%93)          |
-| Türkçe          | yalnızca görev 0–3 (yarım) | 4/19 (%21)           |
-| Otomatik çeviri | –                          | henüz çalıştırılmadı |
+| Koşul           | Kapsam           | Başarı      | %95 güven aralığı |
+| --------------- | ---------------- | ----------- | ----------------- |
+| İngilizce       | 10 görev         | 46/50 (%92) | %81–97            |
+| Türkçe          | 10 görev         | 7/50 (%14)  | %7–26             |
+| İngilizce       | görev 4, 5 ve 9  | 14/15 (%93) | %70–99            |
+| Türkçe          | görev 4, 5 ve 9  | 0/15 (%0)   | %0–20             |
+| Otomatik çeviri | görev 4, 5 ve 9  | 14/15 (%93) | %70–99            |
+
+- **Türkçe komut başarıyı 78 puan düşürdü.** Düşüş 10 görevin hepsinde görüldü.
+- **Çeviri kaybı giderdi.** Çeviri yalnızca 4, 5 ve 9. görevlerde İngilizce aslından farklı çıktığı için bu üç görevde çalıştırıldı.
+- **Robot çoğunlukla başka bir görevi yaptı.** İncelenen 8 başarısız Türkçe videonun 6'sında robot, aynı sahnedeki başka bir görevi yaptı.
+
+Tabloda her görevin ilk 5 denemesi kullanılır. Not defterinin özeti görev 0 ve 1'deki 10 ek İngilizce denemeyi de saydığı için İngilizceyi 56/60 (%93) gösterir.
+
+Ayrıntılar makalede: [`makale/makale.pdf`](makale/makale.pdf)
+
+## Depo içeriği
+
+| Yol                                                | İçerik                                                               |
+| -------------------------------------------------- | -------------------------------------------------------------------- |
+| [`pi05_libero_colab.ipynb`](pi05_libero_colab.ipynb) | Bütün deney kodu ve son çalıştırmanın çıktıları                      |
+| [`sonuclar/`](sonuclar/)                           | Ham sonuçlar, özet tablolar, komut dosyaları ve 23 video             |
+| [`makale/`](makale/)                               | Makale (Word ve PDF) ile sayılarını ve şekillerini üreten `analiz.py` |
 
 ## Yöntem
 
@@ -84,7 +101,7 @@ T4'te başarılı bir deneme çoğunlukla 1–3 dakika, başarısız bir deneme 
 
 ### Çıktılar
 
-Google Drive'da `vla_turkce/ingilizce_test/` klasörüne kaydedilir:
+Not defteri çıktıları Google Drive'da `vla_turkce/ingilizce_test/` klasörüne kaydeder. Bu depodaki `sonuclar/` klasörü onun kopyasıdır:
 
 | Dosya                                    | İçerik                                                                 |
 | ---------------------------------------- | ---------------------------------------------------------------------- |
