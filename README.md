@@ -11,16 +11,18 @@ Görüntü-dil-eylem (VLA) modelleri, kamera görüntüsüne ve yazılı komuta 
 
 Yeni bir model eğitilmez, hazır model yalnızca sınanır.
 
+![alt text](image.png)
+
 ## Durum ve ilk sonuçlar
 
 **Deneyler sürüyor.** Aşağıdaki Türkçe sonuç kesin değildir: 50 denemenin 19'u tamamlandı.
 
-| Koşul | Kapsam | Başarı |
-| --- | --- | --- |
-| İngilizce | 10 görev | 56/60 (%93) |
-| İngilizce | yalnızca görev 0–3 | 28/30 (%93) |
-| Türkçe | yalnızca görev 0–3 (yarım) | 4/19 (%21) |
-| Otomatik çeviri | – | henüz çalıştırılmadı |
+| Koşul           | Kapsam                     | Başarı               |
+| --------------- | -------------------------- | -------------------- |
+| İngilizce       | 10 görev                   | 56/60 (%93)          |
+| İngilizce       | yalnızca görev 0–3         | 28/30 (%93)          |
+| Türkçe          | yalnızca görev 0–3 (yarım) | 4/19 (%21)           |
+| Otomatik çeviri | –                          | henüz çalıştırılmadı |
 
 ## Yöntem
 
@@ -33,28 +35,28 @@ Yeni bir model eğitilmez, hazır model yalnızca sınanır.
 
 ### Koşullar
 
-| Ad | Ne sınanıyor? | Örnek |
-| --- | --- | --- |
-| `en` | LIBERO'nun İngilizce komutu | put the bowl on the plate |
-| `tr` | Türkçe | kaseyi tabağa koy |
+| Ad          | Ne sınanıyor?                                | Örnek                     |
+| ----------- | -------------------------------------------- | ------------------------- |
+| `en`        | LIBERO'nun İngilizce komutu                  | put the bowl on the plate |
+| `tr`        | Türkçe                                       | kaseyi tabağa koy         |
 | `tr_ceviri` | Türkçe komutun İngilizceye otomatik çevirisi | put the bowl on the plate |
-| `tr_devrik` | Farklı sözcük dizilimi (isteğe bağlı) | tabağa koy kaseyi |
-| `tr_ascii` | Türkçe karaktersiz yazım (isteğe bağlı) | kaseyi tabaga koy |
+| `tr_devrik` | Farklı sözcük dizilimi (isteğe bağlı)        | tabağa koy kaseyi         |
+| `tr_ascii`  | Türkçe karaktersiz yazım (isteğe bağlı)      | kaseyi tabaga koy         |
 
 ### Komutlar
 
-| No | İngilizce | Türkçe |
-| --- | --- | --- |
-| 0 | open the middle drawer of the cabinet | dolabın orta çekmecesini aç |
-| 1 | put the bowl on the stove | kaseyi ocağa koy |
-| 2 | put the wine bottle on top of the cabinet | şarap şişesini dolabın üstüne koy |
-| 3 | open the top drawer and put the bowl inside | üst çekmeceyi aç ve kaseyi içine koy |
-| 4 | put the bowl on top of the cabinet | kaseyi dolabın üstüne koy |
-| 5 | push the plate to the front of the stove | tabağı ocağın önüne it |
-| 6 | put the cream cheese in the bowl | krem peyniri kaseye koy |
-| 7 | turn on the stove | ocağı aç |
-| 8 | put the bowl on the plate | kaseyi tabağa koy |
-| 9 | put the wine bottle on the rack | şarap şişesini rafa koy |
+| No  | İngilizce                                   | Türkçe                               |
+| --- | ------------------------------------------- | ------------------------------------ |
+| 0   | open the middle drawer of the cabinet       | dolabın orta çekmecesini aç          |
+| 1   | put the bowl on the stove                   | kaseyi ocağa koy                     |
+| 2   | put the wine bottle on top of the cabinet   | şarap şişesini dolabın üstüne koy    |
+| 3   | open the top drawer and put the bowl inside | üst çekmeceyi aç ve kaseyi içine koy |
+| 4   | put the bowl on top of the cabinet          | kaseyi dolabın üstüne koy            |
+| 5   | push the plate to the front of the stove    | tabağı ocağın önüne it               |
+| 6   | put the cream cheese in the bowl            | krem peyniri kaseye koy              |
+| 7   | turn on the stove                           | ocağı aç                             |
+| 8   | put the bowl on the plate                   | kaseyi tabağa koy                    |
+| 9   | put the wine bottle on the rack             | şarap şişesini rafa koy              |
 
 ## Çalıştırma
 
@@ -65,18 +67,18 @@ Her şey [`pi05_libero_colab.ipynb`](pi05_libero_colab.ipynb) not defterindedir.
 1. Hugging Face hesabınızla [PaliGemma lisansını](https://huggingface.co/google/paligemma-3b-pt-224) kabul edin.
 2. [Hugging Face ayarlarından](https://huggingface.co/settings/tokens) **Read** türünde bir anahtar oluşturun.
 3. Not defterini [Google Colab](https://colab.research.google.com)'da açın. Soldaki 🔑 simgesine anahtarı `HF_TOKEN` adıyla ekleyip not defteri erişimini açın. Anahtarı hücreye yazmayın.
-4. *Çalışma zamanı → Çalışma zamanı türünü değiştir* menüsünden bir NVIDIA GPU seçin. Defter ücretsiz T4'te denendi.
+4. _Çalışma zamanı → Çalışma zamanı türünü değiştir_ menüsünden bir NVIDIA GPU seçin. Defter ücretsiz T4'te denendi.
 
 ### Adımlar
 
-| Adım | Ne yapar? |
-| --- | --- |
-| 1–5 | Drive'ı bağlar, paketleri kurar, simülasyonu sınar |
-| 6–7 | Tek görevle kısa model testi yapar, sonuçları ve videoları gösterir |
-| 8 | İngilizce doğrulama: 10 görev × 5 deneme |
-| 9 | Türkçe komut dosyalarını hazırlar |
-| 10 | Türkçe ve çeviri koşullarını çalıştırır (65 deneme) |
-| 11 | Karşılaştırma tablolarını ve videoları gösterir |
+| Adım | Ne yapar?                                                           |
+| ---- | ------------------------------------------------------------------- |
+| 1–5  | Drive'ı bağlar, paketleri kurar, simülasyonu sınar                  |
+| 6–7  | Tek görevle kısa model testi yapar, sonuçları ve videoları gösterir |
+| 8    | İngilizce doğrulama: 10 görev × 5 deneme                            |
+| 9    | Türkçe komut dosyalarını hazırlar                                   |
+| 10   | Türkçe ve çeviri koşullarını çalıştırır (65 deneme)                 |
+| 11   | Karşılaştırma tablolarını ve videoları gösterir                     |
 
 T4'te başarılı bir deneme çoğunlukla 1–3 dakika, başarısız bir deneme yaklaşık 4 dakika sürer. Her deneme bitince Drive'a yazılır. Oturum koparsa 1–5. adımları yeniden çalıştırıp kaldığınız adımdan devam edin, biten denemeler atlanır.
 
@@ -84,12 +86,12 @@ T4'te başarılı bir deneme çoğunlukla 1–3 dakika, başarısız bir deneme 
 
 Google Drive'da `vla_turkce/ingilizce_test/` klasörüne kaydedilir:
 
-| Dosya | İçerik |
-| --- | --- |
-| `sonuclar.csv` | Her satırda bir deneme: görev, koşul, komut, başarı, adım sayısı, süre |
-| `ozet_kosullar.csv`, `ozet_gorevler.csv` | 11. adımın özet tabloları |
-| `komutlar/` | Her koşulun komut dosyası |
-| `videolar/` | Her görevin ilk denemesinin videosu |
+| Dosya                                    | İçerik                                                                 |
+| ---------------------------------------- | ---------------------------------------------------------------------- |
+| `sonuclar.csv`                           | Her satırda bir deneme: görev, koşul, komut, başarı, adım sayısı, süre |
+| `ozet_kosullar.csv`, `ozet_gorevler.csv` | 11. adımın özet tabloları                                              |
+| `komutlar/`                              | Her koşulun komut dosyası                                              |
+| `videolar/`                              | Her görevin ilk denemesinin videosu                                    |
 
 ## Ücretsiz Colab'da bellek sorunu
 
